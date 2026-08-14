@@ -1,0 +1,235 @@
+{
+  "id": "plugin.com.pot-app.qwen3-tts-realtime-bailian",
+  "plugin_type": "tts",
+  "icon": "icon.svg",
+  "display": "Qwen3 TTS Realtime 百炼",
+  "homepage": "https://github.com/qingye060324/pot-qwen3-tts-bailian",
+  "needs": [
+    {
+      "key": "apiKey",
+      "display": "API Key",
+      "type": "input"
+    },
+    {
+      "key": "wsUrl",
+      "display": "WebSocket URL（留空使用百炼北京地址）",
+      "type": "input"
+    },
+    {
+      "key": "languageMode",
+      "display": "语言判断方式",
+      "type": "select",
+      "options": {
+        "auto": "自动识别文本语言（默认）",
+        "pot": "使用 Pot 传入语言"
+      }
+    },
+    {
+      "key": "fallbackVoice",
+      "display": "其他语言默认音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "zhVoice",
+      "display": "中文音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "enVoice",
+      "display": "英语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "jaVoice",
+      "display": "日语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "koVoice",
+      "display": "韩语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "frVoice",
+      "display": "法语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "esVoice",
+      "display": "西班牙语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "deVoice",
+      "display": "德语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "ruVoice",
+      "display": "俄语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "itVoice",
+      "display": "意大利语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    },
+    {
+      "key": "ptVoice",
+      "display": "葡萄牙语音色",
+      "type": "select",
+      "options": {
+        "Cherry": "Cherry（活泼女声）",
+        "Serena": "Serena（温柔女声）",
+        "Chelsie": "Chelsie（甜美女声）",
+        "Momo": "Momo（自然女声）",
+        "Vivian": "Vivian（知性女声）",
+        "Ethan": "Ethan（自然男声）",
+        "Aiden": "Aiden（清晰男声）",
+        "Moon": "Moon（沉稳男声）",
+        "Maia": "Maia（明亮女声）",
+        "Kai": "Kai（年轻男声）"
+      }
+    }
+  ],
+  "language": {
+    "zh_cn": "zh",
+    "zh_tw": "zh",
+    "en": "en",
+    "ja": "ja",
+    "ko": "ko",
+    "fr": "fr",
+    "es": "es",
+    "ru": "ru",
+    "de": "de",
+    "it": "it",
+    "pt_pt": "pt",
+    "pt_br": "pt",
+    "vi": "vi",
+    "id": "id",
+    "th": "th",
+    "ms": "ms",
+    "ar": "ar",
+    "hi": "hi"
+  }
+}

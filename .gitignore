@@ -1,0 +1,6 @@
+dist/
+*.potext
+*.zip
+.env
+.env.*
+*.log

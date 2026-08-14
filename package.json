@@ -1,0 +1,11 @@
+{
+  "name": "pot-qwen3-tts-bailian",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "release": "npm run check && npm run build"
+  },
+  "license": "MIT"
+}
